@@ -5,6 +5,7 @@
 	<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/ca0eb3d131d4586e62eb5ed31a2cde56035adc8d/icons/rust/rust-plain.svg" alt="Rust">
 	<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/ca0eb3d131d4586e62eb5ed31a2cde56035adc8d/icons/go/go-original.svg" alt="Go">
 	<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="Swift">
+	<img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="Lua">
 </p>
 
 <p align="center">
